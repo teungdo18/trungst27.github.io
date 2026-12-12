@@ -31,7 +31,7 @@
 .mini-player-home .timeline span {min-width:29px}
 .mini-player-home .player-options {grid-column:1/-1;grid-row:4;display:flex;justify-content:space-between;gap:3px;min-height:34px;flex-wrap:wrap}
 .mini-player-home .player-options .icon-button {display:inline-grid;width:30px;height:34px;font-size:13px}
-.mini-player-home .player-options input {display:block;width:48px}
+.mini-player-home .player-options input {display:block;width:88px;min-height:28px;accent-color:var(--accent)}
 .mini-player-home .player-options>span {display:block;font-size:12px;min-width:27px}
 .mini-player-home .library-toggle {display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 4px;font-size:12px;text-decoration:none}
 .mini-player-home .library-toggle[aria-expanded=true] {color:var(--accent)}
@@ -68,20 +68,21 @@
 }
 @media(max-width:760px) {
  .mini-player-home {--mini-width:min(340px,calc(100vw - 24px))}
- .mini-player-home .site-shell {padding-bottom:240px}
+ .mini-player-home .site-shell {padding-bottom:max(260px,calc(env(safe-area-inset-bottom) + 248px))}
  .mini-player-home .header-actions {gap:6px}
  .mini-player-home .intro-replay span {display:none}
  .mini-player-home .intro-replay {width:36px}
- .mini-player-home .listening-room {right:12px;bottom:max(12px,env(safe-area-inset-bottom))}
- .mini-player-home.home-view .library-panel,.mini-player-home .queue-panel {width:var(--mini-width);padding:18px;max-height:calc(100svh - 252px)}
+ .mini-player-home .listening-room {left:12px;right:12px;width:auto;bottom:max(12px,env(safe-area-inset-bottom))}
+ .mini-player-home.home-view .library-panel,.mini-player-home .queue-panel {left:12px;right:12px;width:auto;padding:18px;max-height:calc(100svh - 252px)}
  .mini-player-home .sidebar-footer {max-width:none}
  .mini-player-home .ai-section {max-width:none}
+ .mini-player-home .player-options input {width:min(120px,28vw)}
 }
 @media(max-width:360px) {
  .mini-player-home .player {padding:12px;grid-template-columns:54px minmax(0,1fr);gap:6px 9px}
  .mini-player-home .turntable {width:54px}
  .mini-player-home .playback-buttons {gap:0}
- .mini-player-home .player-options input {width:38px}
+ .mini-player-home .player-options input {width:min(96px,32vw)}
  .mini-player-home .player-options .icon-button {width:27px}
  .mini-player-home .library-toggle {gap:4px}
 }
