@@ -2,7 +2,7 @@
 
 A little music, a little company.
 
-[Visit the website](https://trungxsth.id.vn/) · [Library Manager](https://trungxsth.id.vn/admin.html) · [GitHub @trungst27](https://github.com/trungst27)
+[Visit the website](https://trungxsth.id.vn/) · [Library Manager](https://trungxsth.id.vn/admin.html) · [GitHub @teungdo18](https://github.com/teungdo18)
 
 I’m **Teung**, a third-year Economics student at the Faculty of Development Economics, VNU. This is my personal corner of the internet: a place to introduce myself, share music and keep a little company. Over time, I’d like to grow it into a learning portfolio.
 
@@ -215,7 +215,7 @@ The frontend is hosted on **GitHub Pages** at [trungxsth.id.vn](https://trungxst
 | Previous version | Preserved on `main` |
 | Initial v2 preview tag | `v2.0.0-beta.1` |
 
-Pushes to the publishing branch trigger GitHub Pages deployment. Local edits are not published until committed and pushed. Follow the deployment in [GitHub Actions](https://github.com/trungst27/trungst27.github.io/actions); the source branch is configured in [Settings → Pages](https://github.com/trungst27/trungst27.github.io/settings/pages).
+Pushes to the publishing branch trigger GitHub Pages deployment. Local edits are not published until committed and pushed. Follow the deployment in [GitHub Actions](https://github.com/teungdo18/trungst27.github.io/actions); the source branch is configured in [Settings → Pages](https://github.com/teungdo18/trungst27.github.io/settings/pages).
 
 The beta tag records the initial v2 snapshot. Later commits continue on the feature branch without moving that tag. A stable `v2.0.0` release can be created once the next release is ready.
 
